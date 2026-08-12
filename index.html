@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MarketSignal AI — AI-Powered Technical Analysis</title>
+<meta name="description" content="MarketSignal AI brings AI-generated technical analysis, live broker trading, and a trade journal to stocks, forex, commodities, and metals — all in one iPhone app.">
+<style>
+  :root {
+    --bg: #0a0e1a;
+    --card: #10162a;
+    --border: #1e2740;
+    --text: #f4f6fb;
+    --muted: #8b93a7;
+    --accent-1: #00d4ff;
+    --accent-2: #0055ff;
+    --green: #29d391;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+  }
+  a { color: var(--accent-1); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 0 24px; }
+  header.nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 0;
+    border-bottom: 1px solid var(--border);
+  }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 18px; }
+  .brand .mark {
+    width: 30px; height: 30px; border-radius: 8px;
+    background: linear-gradient(135deg, var(--accent-1), var(--accent-2));
+    display: flex; align-items: center; justify-content: center;
+    font-size: 15px;
+  }
+  nav.links { display: flex; gap: 22px; font-size: 14px; font-weight: 600; }
+  .hero { padding: 80px 0 60px; text-align: center; }
+  .hero h1 {
+    font-size: 40px;
+    font-weight: 900;
+    margin: 0 0 16px;
+    letter-spacing: -0.02em;
+  }
+  .hero p.sub {
+    color: var(--muted);
+    font-size: 18px;
+    max-width: 560px;
+    margin: 0 auto 32px;
+  }
+  .cta-row { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 13px 24px;
+    border-radius: 12px;
+    font-weight: 700;
+    font-size: 15px;
+  }
+  .btn-primary {
+    background: linear-gradient(135deg, var(--accent-1), var(--accent-2));
+    color: #001018;
+  }
+  .btn-primary:hover { text-decoration: none; opacity: 0.92; }
+  .btn-secondary {
+    background: var(--card);
+    color: var(--text);
+    border: 1px solid var(--border);
+  }
+  .btn-secondary:hover { text-decoration: none; border-color: var(--accent-1); }
+  .features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 16px;
+    padding: 40px 0 60px;
+  }
+  .feature {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 22px;
+  }
+  .feature .icon { font-size: 22px; margin-bottom: 10px; display: block; }
+  .feature h3 { margin: 0 0 8px; font-size: 16px; }
+  .feature p { margin: 0; color: var(--muted); font-size: 13.5px; }
+  .section-title {
+    text-align: center;
+    font-size: 26px;
+    font-weight: 800;
+    margin: 0 0 8px;
+  }
+  .section-sub {
+    text-align: center;
+    color: var(--muted);
+    max-width: 520px;
+    margin: 0 auto 32px;
+    font-size: 14.5px;
+  }
+  .pricing {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 32px;
+    max-width: 560px;
+    margin: 0 auto 70px;
+    text-align: center;
+  }
+  .pricing .free-tag {
+    display: inline-block;
+    background: rgba(41, 211, 145, 0.12);
+    color: var(--green);
+    border: 1px solid rgba(41, 211, 145, 0.3);
+    border-radius: 999px;
+    padding: 4px 12px;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 14px;
+  }
+  .pricing h3 { margin: 0 0 6px; font-size: 20px; }
+  .pricing .price { font-size: 30px; font-weight: 900; margin: 14px 0 4px; }
+  .pricing .price span { font-size: 14px; font-weight: 600; color: var(--muted); }
+  .disclaimer {
+    font-size: 12px;
+    color: var(--muted);
+    max-width: 640px;
+    margin: 0 auto 60px;
+    text-align: center;
+    padding: 0 12px;
+  }
+  footer {
+    border-top: 1px solid var(--border);
+    padding: 28px 0 40px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--muted);
+    font-size: 13px;
+  }
+  footer .flinks { display: flex; gap: 18px; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="nav">
+      <div class="brand">
+        <span class="mark">📈</span>
+        MarketSignal AI
+      </div>
+      <nav class="links">
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="support.html">Support</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <h1>Read the market before<br>you act.</h1>
+      <p class="sub">AI-generated technical analysis, live charts, and broker trading for stocks, forex, commodities, and precious metals — all in one iPhone app.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#" id="app-store-link">⬇ Download on the App Store</a>
+        <a class="btn btn-secondary" href="support.html">Get Support</a>
+      </div>
+    </section>
+
+    <section class="features" id="features">
+      <div class="feature">
+        <span class="icon">🔍</span>
+        <h3>46+ Instruments</h3>
+        <p>Stocks (NASDAQ, NYSE, LSE, XETRA), 10 forex pairs, 12 commodities, and 12 metals &amp; minerals — searchable in one place.</p>
+      </div>
+      <div class="feature">
+        <span class="icon">📊</span>
+        <h3>Technical Analysis</h3>
+        <p>RSI, SMA 20/50/200, Bollinger Bands, ATR, and support/resistance — plus ATR-based stop-loss and take-profit levels.</p>
+      </div>
+      <div class="feature">
+        <span class="icon">🤖</span>
+        <h3>AI Trade Commentary</h3>
+        <p>Plain-English summaries of what the indicators are saying, generated for every asset you look at.</p>
+      </div>
+      <div class="feature">
+        <span class="icon">📈</span>
+        <h3>Native Charts</h3>
+        <p>60-day price charts with moving-average overlays and your SL/TP levels, built with Swift Charts.</p>
+      </div>
+      <div class="feature">
+        <span class="icon">⭐</span>
+        <h3>Watchlist &amp; Journal</h3>
+        <p>Track positions, build a watchlist, and log closed trades with running P&amp;L in your currency.</p>
+      </div>
+      <div class="feature">
+        <span class="icon">🔗</span>
+        <h3>Real Broker Trading</h3>
+        <p>Connect IG, Capital.com, or any REST API broker to import, close, and place live orders from the app.</p>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <h2 class="section-title">Simple pricing</h2>
+      <p class="section-sub">Core analysis, charts, watchlist, and the trade journal are free. Upgrade only if you want to trade live.</p>
+      <div class="pricing">
+        <span class="free-tag">FREE CORE APP</span>
+        <h3>MarketSignal AI Premium</h3>
+        <div class="price">£39.99 <span>/ year</span></div>
+        <p style="color: var(--muted); font-size: 13.5px;">Unlocks live broker connectivity — import positions, close trades, and place new orders on your own IG, Capital.com, or custom broker account. Auto-renews annually, cancel anytime in Settings.</p>
+      </div>
+      <p class="disclaimer">MarketSignal AI is designed for informational and educational purposes only and does not constitute financial advice. Trading involves substantial risk of loss and is not suitable for all investors. Always do your own research and consult a qualified financial adviser before making investment decisions.</p>
+    </section>
+
+    <footer>
+      <div>© 2026 GXW Applications. All rights reserved.</div>
+      <div class="flinks">
+        <a href="support.html">Support</a>
+        <a href="mailto:dwilliams067@gmail.com">Contact</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
