@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — MarketSignal AI</title>
+<meta name="description" content="How MarketSignal AI collects, stores, and uses data — broker credentials, AI trade commentary, and subscriptions.">
+<style>
+  :root {
+    --bg: #0a0e1a;
+    --card: #10162a;
+    --border: #1e2740;
+    --text: #f4f6fb;
+    --muted: #8b93a7;
+    --accent-1: #00d4ff;
+    --accent-2: #0055ff;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    line-height: 1.65;
+  }
+  a { color: var(--accent-1); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+  header.nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 0;
+    border-bottom: 1px solid var(--border);
+  }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 18px; }
+  .brand .mark {
+    width: 30px; height: 30px; border-radius: 8px;
+    background: linear-gradient(135deg, var(--accent-1), var(--accent-2));
+    display: flex; align-items: center; justify-content: center;
+    font-size: 15px;
+  }
+  h1 { font-size: 30px; font-weight: 900; margin: 46px 0 6px; letter-spacing: -0.02em; }
+  .updated { color: var(--muted); font-size: 13px; margin: 0 0 34px; }
+  .summary-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 20px 22px;
+    margin-bottom: 36px;
+  }
+  .summary-card h2 { margin: 0 0 10px; font-size: 15px; }
+  .summary-card ul { margin: 0; padding-left: 18px; }
+  .summary-card li { color: var(--muted); font-size: 13.5px; margin-bottom: 6px; }
+  .summary-card li b { color: var(--text); }
+  h2.section {
+    font-size: 19px;
+    font-weight: 800;
+    margin: 38px 0 10px;
+  }
+  p, li { font-size: 14.5px; color: var(--text); }
+  p.muted-note { color: var(--muted); font-size: 13px; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 14px 0 8px;
+    font-size: 13.5px;
+  }
+  th, td {
+    text-align: left;
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+  th { color: var(--muted); font-weight: 700; font-size: 12.5px; text-transform: uppercase; letter-spacing: 0.03em; }
+  td { color: var(--text); }
+  td.dim { color: var(--muted); }
+  footer {
+    border-top: 1px solid var(--border);
+    padding: 28px 0 40px;
+    margin-top: 50px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--muted);
+    font-size: 13px;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="nav">
+      <div class="brand">
+        <span class="mark">📈</span>
+        MarketSignal AI
+      </div>
+      <a href="index.html">← Back to home</a>
+    </header>
+
+    <h1>Privacy Policy</h1>
+    <p class="updated">Last updated: 12 August 2026</p>
+
+    <div class="summary-card">
+      <h2>The short version</h2>
+      <ul>
+        <li><b>No account, no personal profile.</b> MarketSignal AI doesn't require sign-up and doesn't collect your name or email.</li>
+        <li><b>Broker credentials stay on your device.</b> They're stored in the iOS Keychain, device-only, never sent to our servers.</li>
+        <li><b>We have no backend servers or databases.</b> There's nothing of yours for us to store, lose, or sell — the app talks directly to your broker, Anthropic, and Apple.</li>
+        <li><b>No ads, no analytics, no tracking SDKs.</b> We don't use any third-party advertising or analytics libraries.</li>
+      </ul>
+    </div>
+
+    <p>This Privacy Policy explains what data MarketSignal AI ("the App") collects, how it's used, and who it's shared with. The App is developed by GXW Applications ("we", "us", "our"). By using the App, you agree to the practices described here.</p>
+
+    <h2 class="section">Data we collect and how it's used</h2>
+    <table>
+      <tr><th>Data</th><th>Where it's stored</th><th>Why</th></tr>
+      <tr>
+        <td>Broker API credentials (API key/secret, username, password, account ID) for IG, Capital.com, or a custom broker</td>
+        <td class="dim">iOS Keychain only — device-only access, never synced to iCloud, never included in backups, never stored in our servers or app files</td>
+        <td class="dim">To authenticate you with your own broker account so you can view and manage live positions (Premium feature)</td>
+      </tr>
+      <tr>
+        <td>Market data and computed technical indicators (asset symbol, price, RSI, moving averages, ATR, etc.) for the asset you're viewing</td>
+        <td class="dim">Sent to Anthropic's Claude API to generate a commentary response, not stored by us</td>
+        <td class="dim">To generate the AI trade commentary shown in the Analysis screen</td>
+      </tr>
+      <tr>
+        <td>Watchlist, trade journal entries, price alert targets, currency preference</td>
+        <td class="dim">Stored locally on your device only</td>
+        <td class="dim">To power the app's core features between sessions</td>
+      </tr>
+      <tr>
+        <td>Subscription / purchase status</td>
+        <td class="dim">Managed entirely by Apple via StoreKit and the App Store</td>
+        <td class="dim">To verify your Premium subscription and unlock broker connectivity</td>
+      </tr>
+    </table>
+
+    <h2 class="section">Broker connections</h2>
+    <p>When you connect a broker, your credentials are sent directly from your device to that broker's own servers (for example, <code>api.ig.com</code> or Capital.com's API) over an encrypted HTTPS connection, solely to authenticate your session and retrieve your account information. We never see, log, or have access to these credentials or your broker session tokens — they exist only in your device's Keychain and in memory while the app is running. Removing a broker connection in the app permanently deletes its stored credentials from your device.</p>
+
+    <h2 class="section">AI trade commentary (Anthropic)</h2>
+    <p>To generate the plain-English trade commentary shown for an asset, the App sends that asset's symbol, price, and computed technical indicator values to Anthropic's Claude API. This request does not include your name, broker account details, credentials, or any other personal or account-identifying information. This exchange is governed by <a href="https://www.anthropic.com/legal/privacy" target="_blank" rel="noopener">Anthropic's Privacy Policy</a>.</p>
+
+    <h2 class="section">Notifications</h2>
+    <p>Price alerts and watchlist check-in reminders are scheduled and delivered locally on your device using Apple's notification framework. We do not use a remote push notification service, and no notification data is sent to us or to any third party.</p>
+
+    <h2 class="section">Payments and subscriptions</h2>
+    <p>MarketSignal AI Premium is sold as an auto-renewing subscription through the Apple App Store. All payment processing is handled by Apple — we do not receive or store your payment card or billing details. Apple may share your purchase/subscription status with the App so it can unlock Premium features.</p>
+
+    <h2 class="section">What we don't do</h2>
+    <p>We do not use third-party analytics, advertising, or crash-reporting SDKs. We do not sell, rent, or share your data with data brokers or advertisers. We do not build advertising profiles or track you across other apps or websites.</p>
+
+    <h2 class="section">Data retention and deletion</h2>
+    <p>Broker credentials remain in your device's Keychain until you disconnect the broker or delete the App. Watchlist, trade journal, and preference data remain on your device until you delete the App or clear its data. Because we don't operate servers that store your data, deleting the App removes everything the App stored on your behalf.</p>
+
+    <h2 class="section">Children's privacy</h2>
+    <p>MarketSignal AI is not directed at children and is not intended for use by anyone under the age of 17, consistent with its App Store age rating. We do not knowingly collect data from children.</p>
+
+    <h2 class="section">Changes to this policy</h2>
+    <p>We may update this Privacy Policy from time to time. Material changes will be reflected by updating the "Last updated" date above. Continued use of the App after changes take effect constitutes acceptance of the revised policy.</p>
+
+    <h2 class="section">Contact us</h2>
+    <p>Questions about this policy or how your data is handled? Email <a href="mailto:dwilliams067@gmail.com?subject=MarketSignal%20AI%20Privacy">dwilliams067@gmail.com</a>.</p>
+
+    <p class="muted-note">MarketSignal AI is provided for informational and educational purposes only and does not constitute financial advice. Trading involves substantial risk of loss.</p>
+
+    <footer>
+      <div>© 2026 GXW Applications. All rights reserved.</div>
+      <div><a href="support.html">Support</a></div>
+    </footer>
+  </div>
+</body>
+</html>
